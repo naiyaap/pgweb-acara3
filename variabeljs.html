@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Belajar Javascript</title>
+</head>
+
+<body>
+    <h3>Operasi Aritmatika</h3>
+
+    <h2>Soal!</h2>
+    <p>Apabila x = -20 dan y = -110, 
+    </p>
+
+    <p id="hasil_penjumlahan"></p>
+    <p id="hasil_pengurangan"></p>
+    <p id="hasil_perkalian"></p>
+    <hp id="hasil_pembagian"></hp>
+
+    <script>
+        //variabel string/text
+        var nama = "Naiya";
+
+        //variabel number/angka
+        var umur = 20;
+
+        //variabel boolean/true-false
+        var jomblo = true;
+
+        //variabel array/daftar
+        var buah = ["mangga", "pisang", "apel"];
+
+        var urutan_angka = [1, 2, 3, 4, 5];
+
+        console.log(
+        "Nama: " + nama + 
+        ", Umur: " + umur + 
+        ", Jomblo: " + jomblo +
+        ", Buah: " + buah[2] +
+        ", Angka Favorite: " + urutan_angka[4]
+        );
+
+        //aritmatika + - * /
+        var x = -20;
+        var y = -110;
+
+        //penjumlahan
+        var jumlah = x + y;
+        var hasiljumlah = "Jumlah dari " + x + " dan " + y + " adalah " + jumlah;
+        console.log(hasiljumlah);
+
+        //menampilkan hasil penjumlahan ke halaman web pada element dengan id hasil_penjumlahan
+        document.getElementById("hasil_penjumlahan").innerHTML = hasiljumlah;
+
+        //pengurangan
+        var kurang = x - y;
+        var hasilkurang = "Pengurangan dari " + x + " dan " + y + " adalah " + kurang;
+        console.log(hasilkurang);
+        document.getElementById("hasil_pengurangan").innerHTML = hasilkurang;
+
+        //perkalian
+        var kali = x * y;
+        var hasilkali = "Perkalian dari " + x + " dan " + y + " adalah " + kali;
+        console.log(hasilkali);
+        document.getElementById("hasil_perkalian").innerHTML = hasilkali;
+
+
+        //pembagian
+        var bagi = x / y;
+        var hasilbagi = "Pembagian dari " + x + " dan " + y + " adalah " + bagi;
+        console.log(hasilbagi);
+        document.getElementById("hasil_pembagian").innerHTML = hasilbagi;
+
+
+    </script>    
+</body>
+</html>
